@@ -115,23 +115,9 @@ function Login() {
             {error && <p style={{ color: 'red' }}>{error}</p>}
             <MDBBtn className="mb-4 w-100" size="lg" onClick={handleSubmit}>Sign in</MDBBtn>
      
-            {/* <div className="divider d-flex align-items-center my-4">
-              <p className="text-center fw-bold mx-3 mb-0">OR</p>
-            </div>
-
-            <MDBBtn className="mb-4 w-100" size="lg" style={{backgroundColor: '#3b5998'}}>
-              <MDBIcon fab icon="facebook-f" className="mx-2"/>
-              Continue with Facebook
-            </MDBBtn> */}
-{/* 
-            <MDBBtn className="mb-4 w-100" size="lg" style={{backgroundColor: '#55acee'}}>
-              <MDBIcon fab icon="twitter" className="mx-2"/>
-              Continue with Twitter
-            </MDBBtn> */}
+            
           </MDBCol>
-          {/* <p>
-        Don't have an account? <Link to="/register">Register here</Link>
-      </p> */}
+        
         </MDBRow>
 
       </MDBCard>
